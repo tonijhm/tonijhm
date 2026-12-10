@@ -15,6 +15,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-- 🔭 I’m currently working on my profile.
-- 🌱 I’m currently exploring the world of **GitHub**.
+- 🔭 Currently exploring the world of **GitHub**.
 - ⚡ I like my `README.md` short enough to read over a sip of coffee.
