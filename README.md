@@ -16,4 +16,4 @@ Here are some ideas to get you started:
 -->
 
 - 🔭 Currently exploring the world of **GitHub**.
-- ⚡ I like my `README.md` short enough to read over a sip of coffee.
+- ⚡ I like my `README.md` short enough to read over a sip of coffee, ...and also eat a biscuit.
